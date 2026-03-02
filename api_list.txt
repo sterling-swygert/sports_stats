@@ -1,0 +1,6 @@
+teams: site.api.espn.com/apis/site/v2/sports/football/nfl/teams/{TEAM_ID}
+teams in year: sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/{YEAR}/teams
+teams by year: sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/{YEAR}/teams/{TEAM_ID}
+roster of team: site.api.espn.com/apis/site/v2/sports/football/nfl/teams/{TEAM_ID}/roster
+game stats by player on team: sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/{EVENT_ID}/competitions/{EVENT_ID}/competitors/{TEAM_ID}/roster/{ATHLETE_ID}/statistics/0
+roster for game: sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/{EVENT_ID}/competitions/{EVENT_ID}/competitors/{TEAM_ID}/roster
